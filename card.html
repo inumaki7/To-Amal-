@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>معايدة السنة الجديدة لأمل ✦ 2027</title>
+<meta name="description" content="معايدة السنة الجديدة وكلام حلو عن صحبتك يا أمل، مع أغنيتك الخاصة.">
+<meta property="og:title" content="معايدة السنة الجديدة لأمل ✦">
+<meta property="og:description" content="كل سنة وانتي أجمل أمل بحياتنا. افتحي معايدتك واسمعي أغنيتك.">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="aurora" aria-hidden="true"><span class="orb orb-1"></span><span class="orb orb-2"></span><span class="orb orb-3"></span></div>
+
+<main class="page">
+  <header class="topbar">
+    <span class="topbar-line"></span>
+    <span class="topbar-text">✦ يا هلا بالسنة الجديدة ✦</span>
+    <span class="topbar-line"></span>
+  </header>
+
+  <!-- بطاقة المعايدة -->
+  <section class="hero-card">
+    <div class="corner corner-tr"></div><div class="corner corner-tl"></div>
+    <div class="corner corner-br"></div><div class="corner corner-bl"></div>
+    <div class="ornament" aria-hidden="true">❦</div>
+    <p class="to-line">حق وحدة اسمها أمل… ووجودها بحد ذاته أمل</p>
+    <h1 class="name">أمل</h1>
+    <div class="name-divider" aria-hidden="true"><span></span>✦<span></span></div>
+    <p class="hero-wish">كل سنة وانتي بخير يا الغالية</p>
+
+    <div class="message">
+      <p>يا هلا والله بـ<strong>أمل</strong> الغالية،</p>
+      <p>وش أخبارك؟ مع بداية السنة الجديدة حبيت أرسل لك هالمعايدة وأقول لك اللي ما تقوله الكلمات العادية:</p>
+      <p class="message-highlight">انتي الأمل اللي يحلّي الأيام، والضحكة اللي تنوّر كل مكان تدخلينه.</p>
+      <p>أتمنى لك سنة مليانة حب ونجاح وصحة، وأيام تشبه قلبك الحلو… دافية ومضيئة وما تنتسى أبد.</p>
+      <p>كل سنة وانتي أجمل شي صار بهالسنة. ✦</p>
+    </div>
+
+    <p class="signature">— بكل الحب، حق اللي تستاهل كل الحب —</p>
+  </section>
+
+  <!-- مشغّل الأغنية -->
+  <section class="player-card" aria-label="مشغل الأغنية">
+    <div class="disc-wrap">
+      <div id="disc" class="disc" aria-hidden="true">
+        <div class="disc-hole"></div>
+        <span class="disc-letter">أ</span>
+      </div>
+    </div>
+    <div class="player-info">
+      <h3 class="player-title">أغنيتك الخاصة</h3>
+      <p id="playerStatus" class="player-status">اضغطي زر التشغيل واستمعي عاد</p>
+      <div class="equalizer" id="equalizer" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="progress-track" id="progressTrack" role="progressbar" aria-label="تقدم الأغنية">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+      <div class="time-row"><span id="currentTime">0:00</span><span id="durationTime">0:00</span></div>
+    </div>
+    <button id="playBtn" class="play-btn" type="button" aria-label="تشغيل الأغنية">
+      <svg id="playIcon" viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+      <svg id="pauseIcon" viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true" style="display:none"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+    </button>
+    <audio id="song" src="song.mp3" preload="auto" loop></audio>
+  </section>
+
+  <!-- كلام حلو عن صحبتها -->
+  <section class="friend-card">
+    <div class="corner corner-tr"></div><div class="corner corner-tl"></div>
+    <div class="corner corner-br"></div><div class="corner corner-bl"></div>
+    <div class="ornament" aria-hidden="true">✦</div>
+    <h2 class="friend-title">عن صحبتك يا أمل</h2>
+    <div class="message friend-text">
+      <p>فيه ناس وجودهم بالحياة نعمة، وانتي وحدة منهم والله. صحبتك مو بس صداقة… هي راحة قلب وضحكة من الروح، ووناسة تخلي الأيام الثقيلة أخف وأحلى بكثير.</p>
+      <p>معك عرفت إن الصديقة الصح ما تحتاج كلام واجد؛ يكفي وجودك جنبي، وطيبة قلبك، وروحك الحلوة اللي تنثر الأمل وين ما حلّيتي.</p>
+      <p class="message-highlight">انتي مو بس صديقتي… انتي أختي اللي اختارها قلبي، وأحلى هدايا العمر كلها.</p>
+      <p>أدعي لك بكل سنة جديدة إنها تجيب لك الفرح اللي تستاهلينه، وإن ضحكتك ما تفارق وجهك أبد. وعد مني ترا: أظل جنبك بالفرح والحزن، بالضيق والفرج… لأن مثلك والله ما يتعوّضون.</p>
+      <p>دامت صحبتنا عمر كامل، ودمتي انتي أمل ما ينطفي بحياتي أبد. ✦</p>
+    </div>
+  </section>
+
+  <!-- العد التنازلي -->
+  <section class="countdown-card">
+    <h3 class="section-title">العد التنازلي لاستقبال السنة الجديدة</h3>
+    <div class="count-grid">
+      <div class="count-box"><span id="cd-days" class="count-num">00</span><span class="count-label">يوم</span></div>
+      <div class="count-sep">:</div>
+      <div class="count-box"><span id="cd-hours" class="count-num">00</span><span class="count-label">ساعة</span></div>
+      <div class="count-sep">:</div>
+      <div class="count-box"><span id="cd-mins" class="count-num">00</span><span class="count-label">دقيقة</span></div>
+      <div class="count-sep">:</div>
+      <div class="count-box"><span id="cd-secs" class="count-num">00</span><span class="count-label">ثانية</span></div>
+    </div>
+    <p id="countDone" class="count-done" style="display:none">✦ كل سنة وانتي بخير يا أمل ✦</p>
+  </section>
+
+  <!-- الأمنيات -->
+  <section class="wishes">
+    <h3 class="section-title">أمنياتي لك بهالسنة</h3>
+    <div class="wish-grid">
+      <button class="wish-card" type="button">
+        <span class="wish-icon">✦</span>
+        <span class="wish-title">سنة مليانة حب</span>
+        <span class="wish-text">حب حولك بكل يوم، وقلب مطمئن ما يعرف الحزن أبد</span>
+      </button>
+      <button class="wish-card" type="button">
+        <span class="wish-icon">✧</span>
+        <span class="wish-title">نجاح وتفوق</span>
+        <span class="wish-text">كل أحلامك تتحقق، وكل خطوة تمشينها تتكلل بالتوفيق يا رب</span>
+      </button>
+      <button class="wish-card" type="button">
+        <span class="wish-icon">✦</span>
+        <span class="wish-title">ضحك على طول</span>
+        <span class="wish-text">أيام خفيفة وحلوة، وضحكة ما تفارق وجهك أبد</span>
+      </button>
+    </div>
+  </section>
+
+  <div class="celebrate-row">
+    <button id="celebrateBtn" class="gold-btn big" type="button">✦ احتفلي من جديد يلا ✦</button>
+  </div>
+
+  <footer class="footer">
+    <p>سويت لك هالمعايدة من قلبي… لك انتي وبس يا أمل ✦</p>
+    <p class="footer-year">سنة جديدة سعيدة · 2027</p>
+    <p class="credit-en" dir="ltr">This website was created by Hijazi</p>
+  </footer>
+</main>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+<script>
+(function () {
+  var audio = document.getElementById("song");
+  function launch() {
+    if (typeof confetti !== "undefined") {
+      confetti({ particleCount: 170, spread: 110, origin: { y: 0.65 }, colors: ["#d4af37", "#f5d67b", "#ffe9a8", "#9b1b4a", "#c21847", "#fff6ec"], zIndex: 80 });
+      var end = Date.now() + 1600;
+      (function frame() {
+        confetti({ particleCount: 5, angle: 60, spread: 60, origin: { x: 0, y: 0.8 }, colors: ["#d4af37", "#f5d67b", "#9b1b4a", "#fff6ec"], zIndex: 80 });
+        confetti({ particleCount: 5, angle: 120, spread: 60, origin: { x: 1, y: 0.8 }, colors: ["#d4af37", "#f5d67b", "#9b1b4a", "#fff6ec"], zIndex: 80 });
+        if (Date.now() < end) requestAnimationFrame(frame);
+      })();
+    }
+    var p = audio.play();
+    if (p && p.catch) {
+      p.catch(function () {
+        var t = document.getElementById("toast");
+        if (t) {
+          t.textContent = "يلا اضغطي زر التشغيل الذهبي عشان تسمعين أغنيتك ✦";
+          t.classList.add("show");
+          setTimeout(function () { t.classList.remove("show"); }, 4500);
+        }
+      });
+    }
+  }
+  if (document.readyState === "complete") launch();
+  else window.addEventListener("load", launch);
+})();
+</script>
+</body>
+</html>
